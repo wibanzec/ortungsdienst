@@ -3,167 +3,283 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Charles Meylan — Senior IT Manager</title>
-  <meta name="description" content="Senior IT Manager specialising in Digital Transformation &amp; IT Leadership across Switzerland." />
+  <title>Charles Meylan — IT Manager</title>
+  <meta name="description" content="IT Manager with a Federal Diploma, ITIL certification and a track record of large-scale infrastructure transformation across Switzerland." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- ─── HERO ─────────────────────────────────────────────────────────── -->
+  <!-- ── NAV ─────────────────────────────────────────────────────── -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">CM<span class="nav-dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#approach">Approach</a></li>
+        <li><a href="#contact" class="nav-cta">Get in touch</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ── HERO ────────────────────────────────────────────────────── -->
   <header class="hero">
-    <div class="container">
-      <p class="hero-label">Senior IT Manager</p>
-      <h1 class="hero-name">Charles Meylan</h1>
-      <p class="hero-sub">Digital Transformation &amp; IT Leadership</p>
-      <hr class="hero-rule" />
-      <p class="hero-tagline"><em>Turning technology into business value&nbsp;— without disruption.</em></p>
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="container hero-content">
+      <p class="hero-tag">
+        <span class="hero-dot" aria-hidden="true"></span>
+        IT Manager
+      </p>
+      <h1 class="hero-name">Charles<br>Meylan<span class="hero-period">.</span></h1>
+      <p class="hero-tagline">Infrastructure &nbsp;·&nbsp; Strategy &nbsp;·&nbsp; Delivery</p>
+      <p class="hero-sub">IT leadership that turns complex technology decisions<br class="hero-br"> into clear, measurable business outcomes.</p>
       <div class="hero-actions">
-        <a href="https://linkedin.com/in/charles-meylan" target="_blank" rel="noopener" class="btn btn-primary">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          View LinkedIn
-        </a>
-        <a href="mailto:charles.meylan@bluewin.ch" class="btn btn-outline">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          Get in touch
-        </a>
+        <a href="#career" class="btn btn-primary">View career</a>
+        <a href="#contact" class="btn btn-ghost">Get in touch</a>
       </div>
+    </div>
+    <div class="hero-meta" aria-hidden="true">
+      <span>LEADERSHIP &nbsp;/&nbsp; INFRASTRUCTURE &nbsp;/&nbsp; TRANSFORMATION</span>
+      <span>Basel &nbsp;·&nbsp; Zürich &nbsp;·&nbsp; Switzerland</span>
     </div>
   </header>
 
   <main>
 
-    <!-- ─── FLAGSHIP ACHIEVEMENT ─────────────────────────────────────────── -->
-    <section class="section">
-      <div class="container">
-        <p class="section-label">Flagship Achievement</p>
-        <div class="achievement-box">
-          <p>
-            Delivered <span class="hl">enterprise-wide IT transformation across Switzerland</span> — migrating
-            <span class="hl">250 users</span> from Dialpad to Zoom Telephony, leading a full
-            <span class="hl">Windows 10→11 estate upgrade</span>, and rolling out
-            <span class="hl">Intune-managed devices</span> — all on schedule with
-            <span class="hl-green">zero critical business disruption</span>.
-          </p>
+    <!-- ── 01 INTRODUCTION ─────────────────────────────────────── -->
+    <section class="section-intro" id="about">
+      <div class="container intro-grid">
+        <div class="intro-left">
+          <p class="section-num">01 / INTRODUCTION</p>
+          <h2 class="section-headline">Technology<br>that earns<br>trust.</h2>
+        </div>
+        <div class="intro-right">
+          <p class="intro-lead">I connect IT infrastructure decisions to the people and business priorities behind them.</p>
+          <p class="intro-body">With a Federal IT Manager Diploma (ICT-Berufsbildung Schweiz) and ITIL certification, I bring both strategic thinking and hands-on delivery. My track record spans enterprise-wide device rollouts, telephony migrations and end-user computing strategy — always with zero critical disruption as the non-negotiable outcome.</p>
+          <p class="intro-body">Working fluently in German, French and English means I can lead and communicate across Swiss organisations without translation layers slowing things down.</p>
         </div>
       </div>
     </section>
 
-    <!-- ─── WHAT I BRING ─────────────────────────────────────────────────── -->
-    <section class="section section-alt">
+    <!-- ── PILLARS ──────────────────────────────────────────────── -->
+    <section class="section-pillars">
+      <div class="container pillars-grid">
+
+        <div class="pillar">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 7h10M7 10h5"/></svg>
+          </div>
+          <h3>Technology &amp; Infrastructure</h3>
+          <p>Device lifecycle, cloud migration, Intune MDM and dependable day-to-day operations at scale.</p>
+        </div>
+
+        <div class="pillar">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>IT Service Management</h3>
+          <p>ITIL-certified. Structured incident handling, SLA ownership and continuous service improvement.</p>
+        </div>
+
+        <div class="pillar">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><path d="M20 20c0-3-1.8-5.5-4-6.5"/></svg>
+          </div>
+          <h3>People &amp; Partnerships</h3>
+          <p>Trilingual leadership, stakeholder alignment, supplier management and team development.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── 02 CAREER ────────────────────────────────────────────── -->
+    <section class="section-career" id="career">
       <div class="container">
-        <p class="section-label">What I Bring</p>
-        <div class="cards">
+        <div class="career-header">
+          <p class="section-num">02 / CAREER</p>
+          <h2 class="section-headline">Experience<br>that delivers.</h2>
+        </div>
 
-          <div class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        <div class="career-list">
+
+          <!-- Syngenta -->
+          <div class="career-item">
+            <div class="career-num" aria-hidden="true">01</div>
+            <div class="career-body">
+              <div class="career-top">
+                <div>
+                  <p class="career-tag">Leadership &nbsp;·&nbsp; Digital Transformation</p>
+                  <h3 class="career-role">IT Manager Site Services</h3>
+                  <p class="career-co">Syngenta Group &nbsp;·&nbsp; Basel, Switzerland</p>
+                </div>
+                <span class="career-period">Mar 2023 – Dec 2025</span>
+              </div>
+              <p class="career-desc">Led enterprise-wide IT transformation across Switzerland — migrating <strong>250 users</strong> from Dialpad to Zoom Telephony, delivering a full <strong>Windows 10→11 estate upgrade</strong> and rolling out <strong>Intune-managed devices</strong>, all on schedule with zero critical business disruption.</p>
+              <div class="career-tags">
+                <span>Intune MDM</span>
+                <span>Zoom Telephony</span>
+                <span>Windows 11</span>
+                <span>Change Management</span>
+                <span>250-user scale</span>
+              </div>
             </div>
-            <h3 class="card-title">Digital Transformation</h3>
-            <p class="card-body">End-to-end change delivery across complex, multi-site organisations</p>
           </div>
 
-          <div class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          <!-- BIL Suisse -->
+          <div class="career-item">
+            <div class="career-num" aria-hidden="true">02</div>
+            <div class="career-body">
+              <div class="career-top">
+                <div>
+                  <p class="career-tag">Service Management &nbsp;·&nbsp; EUC Strategy</p>
+                  <h3 class="career-role">IT Service Management Specialist</h3>
+                  <p class="career-co">BIL Suisse &nbsp;·&nbsp; Zürich, Switzerland</p>
+                </div>
+                <span class="career-period">Dec 2019 – Nov 2022</span>
+              </div>
+              <p class="career-desc">Shaped the end-user computing strategy during the organisation's Windows 11 migration — defining compatibility standards, testing criteria and a phased rollout approach adopted across BIL. Brought SaaS disciplines and requirements analysis to a complex, regulated environment.</p>
+              <div class="career-tags">
+                <span>SaaS</span>
+                <span>Requirements Analysis</span>
+                <span>EUC Strategy</span>
+                <span>ITIL</span>
+              </div>
             </div>
-            <h3 class="card-title">Change Management</h3>
-            <p class="card-body">Stakeholder alignment, user adoption &amp; zero-disruption transitions</p>
           </div>
 
-          <div class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          <!-- Meier Tobler -->
+          <div class="career-item career-item--minor">
+            <div class="career-num" aria-hidden="true">03</div>
+            <div class="career-body">
+              <div class="career-top">
+                <div>
+                  <p class="career-tag">Technical Foundation</p>
+                  <h3 class="career-role">IT System Administrator</h3>
+                  <p class="career-co">Meier Tobler &nbsp;·&nbsp; Zürich, Switzerland</p>
+                </div>
+                <span class="career-period">Jun 2018 – Sep 2019</span>
+              </div>
+              <p class="career-desc">Managed application installation and support, workplace planning and device lifecycle across the organisation — the hands-on foundation for everything that followed.</p>
             </div>
-            <h3 class="card-title">IT Infrastructure</h3>
-            <p class="card-body">Modern device management, cloud migration &amp; full estate upgrades</p>
           </div>
 
         </div>
       </div>
     </section>
 
-    <!-- ─── EXPERIENCE HIGHLIGHTS ────────────────────────────────────────── -->
-    <section class="section">
-      <div class="container">
-        <p class="section-label">Experience Highlights</p>
-        <div class="timeline">
+    <!-- ── 03 APPROACH ──────────────────────────────────────────── -->
+    <section class="section-approach" id="approach">
+      <div class="container approach-grid">
 
-          <div class="timeline-item">
-            <div class="timeline-meta">
-              <span class="timeline-period">2019 – present</span>
-              <span class="timeline-dot"></span>
-            </div>
-            <div class="timeline-content">
-              <h3 class="timeline-role">IT Manager</h3>
-              <p class="timeline-org">Switzerland</p>
-              <p class="timeline-desc">Led enterprise-wide digital transformation programmes including telephony migration, device management rollout and full OS estate upgrade across Switzerland — zero disruption, on schedule.</p>
+        <div class="approach-left">
+          <p class="section-num section-num--light">03 / APPROACH</p>
+          <h2 class="section-headline section-headline--light">How<br>I lead.</h2>
+          <p class="approach-note">Built from experience across global enterprise and mid-size Swiss organisations.</p>
+        </div>
+
+        <div class="approach-right">
+          <div class="principle">
+            <svg class="principle-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <div>
+              <h4>Start with the business</h4>
+              <p>Understand what colleagues need to achieve before choosing a tool or designing a process.</p>
             </div>
           </div>
-
-          <div class="timeline-item">
-            <div class="timeline-meta">
-              <span class="timeline-period">Earlier career</span>
-              <span class="timeline-dot"></span>
-            </div>
-            <div class="timeline-content">
-              <h3 class="timeline-role">IT Professional</h3>
-              <p class="timeline-org">Various roles</p>
-              <p class="timeline-desc">Progressive experience across IT operations, infrastructure and support roles, building a strong foundation in systems management and cross-functional collaboration.</p>
+          <div class="principle">
+            <svg class="principle-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <div>
+              <h4>Build trust through reliability</h4>
+              <p>Set realistic expectations, communicate early, and make service ownership clear at every level.</p>
             </div>
           </div>
+          <div class="principle">
+            <svg class="principle-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <div>
+              <h4>Deliver without disruption</h4>
+              <p>Plan change carefully. Pilot early. Measure outcomes against what the business actually cares about.</p>
+            </div>
+          </div>
+          <div class="principle">
+            <svg class="principle-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            <div>
+              <h4>Lead across languages</h4>
+              <p>Working fluently in German, French and English removes barriers before they slow the project down.</p>
+            </div>
+          </div>
+        </div>
 
+      </div>
+    </section>
+
+    <!-- ── PROFILE STRIP ────────────────────────────────────────── -->
+    <section class="section-profile">
+      <div class="container profile-grid">
+        <div class="profile-item">
+          <p class="profile-label">Education</p>
+          <p class="profile-value">Federal Diploma · ICT-Manager</p>
+          <p class="profile-sub">ICT-Berufsbildung Schweiz &nbsp;·&nbsp; 2017–2018</p>
+        </div>
+        <div class="profile-divider" aria-hidden="true"></div>
+        <div class="profile-item">
+          <p class="profile-label">Certification</p>
+          <p class="profile-value">ITIL · IT Service Management</p>
+          <p class="profile-sub">IT Infrastructure &amp; Strategy</p>
+        </div>
+        <div class="profile-divider" aria-hidden="true"></div>
+        <div class="profile-item">
+          <p class="profile-label">Languages</p>
+          <p class="profile-value">German · French · English</p>
+          <p class="profile-sub">Fluent across Swiss organisations</p>
+        </div>
+        <div class="profile-divider" aria-hidden="true"></div>
+        <div class="profile-item">
+          <p class="profile-label">Availability</p>
+          <p class="profile-value profile-value--green">● Open to opportunities</p>
+          <p class="profile-sub">Senior IT Manager &amp; Head of IT</p>
         </div>
       </div>
     </section>
 
-    <!-- ─── SEEKING ──────────────────────────────────────────────────────── -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="seeking-bar">
-          <span class="seeking-dot" aria-hidden="true"></span>
-          <p><strong>Actively seeking</strong> Senior IT Manager &amp; Head of IT roles — Switzerland (Jura, Neuchâtel, Bern, Basel, Zürich)</p>
-        </div>
-      </div>
-    </section>
+    <!-- ── 04 CONNECT ───────────────────────────────────────────── -->
+    <section class="section-contact" id="contact">
+      <div class="container contact-grid">
 
-    <!-- ─── CONNECT ──────────────────────────────────────────────────────── -->
-    <section class="section">
-      <div class="container">
-        <p class="section-label">Connect</p>
-        <div class="connect-grid">
-          <ul class="connect-list">
+        <div class="contact-left">
+          <p class="section-num">04 / CONNECT</p>
+          <h2 class="section-headline">Let's talk.</h2>
+          <p class="contact-body">Available for Senior IT Manager and Head of IT roles across Switzerland — Jura, Neuchâtel, Bern, Basel, Zürich.</p>
+        </div>
+
+        <div class="contact-right">
+          <ul class="contact-list">
             <li>
-              <svg class="connect-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-              <a href="https://linkedin.com/in/charles-meylan" target="_blank" rel="noopener">linkedin.com/in/charles-meylan</a>
-            </li>
-            <li>
-              <svg class="connect-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
               <a href="mailto:charles.meylan@bluewin.ch">charles.meylan@bluewin.ch</a>
             </li>
             <li>
-              <svg class="connect-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span>Switzerland — Jura, Neuchâtel, Bern, Basel, Zürich</span>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              <a href="https://linkedin.com/in/charles-meylan" target="_blank" rel="noopener">linkedin.com/in/charles-meylan</a>
             </li>
             <li>
-              <svg class="connect-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
-              <span>Open to Senior IT Manager &amp; Head of IT roles</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Jura &nbsp;·&nbsp; Neuchâtel &nbsp;·&nbsp; Bern &nbsp;·&nbsp; Basel &nbsp;·&nbsp; Zürich</span>
             </li>
           </ul>
           <div class="qr-block">
-            <p class="qr-label">Scan for LinkedIn</p>
+            <p class="qr-label">LinkedIn QR</p>
             <div id="qrcode"></div>
-            <p class="qr-url">linkedin.com/in/charles-meylan</p>
           </div>
         </div>
+
       </div>
     </section>
 
   </main>
 
-  <!-- ─── FOOTER ───────────────────────────────────────────────────────── -->
+  <!-- ── FOOTER ───────────────────────────────────────────────── -->
   <footer class="footer">
     <div class="container footer-inner">
       <p>© 2026 Charles Meylan</p>
@@ -171,14 +287,13 @@
     </div>
   </footer>
 
-  <!-- QR code (client-side, no external tracking) -->
   <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
   <script>
     new QRCode(document.getElementById("qrcode"), {
       text: "https://linkedin.com/in/charles-meylan",
-      width: 96,
-      height: 96,
-      colorDark: "#1a2332",
+      width: 84,
+      height: 84,
+      colorDark: "#111827",
       colorLight: "#ffffff",
       correctLevel: QRCode.CorrectLevel.M
     });
