@@ -2,18 +2,20 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --navy:   #1a2332;
-  --navy-2: #243045;
-  --teal:   #2a8fa8;
-  --teal-2: #1d7a91;
-  --green:  #2e9e5b;
-  --text:   #1a2332;
-  --muted:  #5a6478;
-  --border: #e0e5ee;
-  --bg-alt: #f4f7fb;
-  --white:  #ffffff;
-  --radius: 8px;
-  --shadow: 0 2px 12px rgba(26,35,50,.08);
+  --navy:      #1a2332;
+  --navy-2:    #243045;
+  --teal:      #2a8fa8;
+  --teal-2:    #1d7a91;
+  --teal-text: #1c6a7d;
+  --green:     #2e9e5b;
+  --green-text:#1f7a44;
+  --text:      #1a2332;
+  --muted:     #5a6478;
+  --border:    #e0e5ee;
+  --bg-alt:    #f4f7fb;
+  --white:     #ffffff;
+  --radius:    8px;
+  --shadow:    0 2px 12px rgba(26,35,50,.08);
 }
 
 html { scroll-behavior: smooth; }
@@ -27,8 +29,9 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-a { color: var(--teal); text-decoration: none; }
+a { color: var(--teal-text); text-decoration: none; }
 a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; border-radius: 3px; }
 
 /* ── Layout ──────────────────────────────────────────────────────── */
 .container {
@@ -136,8 +139,8 @@ a:hover { text-decoration: underline; }
   box-shadow: var(--shadow);
 }
 
-.hl       { color: var(--teal);  font-weight: 500; }
-.hl-green { color: var(--green); font-weight: 500; }
+.hl       { color: var(--teal-text);  font-weight: 500; }
+.hl-green { color: var(--green-text); font-weight: 500; }
 
 /* ── Cards ───────────────────────────────────────────────────────── */
 .cards {
@@ -225,7 +228,7 @@ a:hover { text-decoration: underline; }
 
 .timeline-desc {
   font-size: 13.5px;
-  color: var(--teal);
+  color: var(--teal-text);
   line-height: 1.6;
 }
 

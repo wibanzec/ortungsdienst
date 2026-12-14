@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Charles Meylan — Senior IT Manager</title>
   <meta name="description" content="Senior IT Manager specialising in Digital Transformation &amp; IT Leadership across Switzerland." />
+  <link rel="canonical" href="https://charles-meylan.site/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://charles-meylan.site/" />
+  <meta property="og:title" content="Charles Meylan — Senior IT Manager" />
+  <meta property="og:description" content="Digital Transformation &amp; IT Leadership across Switzerland. Turning technology into business value — without disruption." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Charles Meylan — Senior IT Manager" />
+  <meta name="twitter:description" content="Digital Transformation &amp; IT Leadership across Switzerland." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a2332'/%3E%3Crect x='4' y='26' width='24' height='2.5' rx='1' fill='%232a8fa8'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='system-ui,sans-serif' font-size='13' font-weight='700' fill='%23ffffff'%3ECM%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -152,7 +161,7 @@
               <span>Open to Senior IT Manager &amp; Head of IT roles</span>
             </li>
           </ul>
-          <div class="qr-block">
+          <div class="qr-block" id="qr-block">
             <p class="qr-label">Scan for LinkedIn</p>
             <div id="qrcode"></div>
             <p class="qr-url">linkedin.com/in/charles-meylan</p>
@@ -171,17 +180,25 @@
     </div>
   </footer>
 
-  <!-- QR code (client-side, no external tracking) -->
-  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <!-- QR code (client-side, no external tracking; hides gracefully if blocked) -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js" crossorigin="anonymous"></script>
   <script>
-    new QRCode(document.getElementById("qrcode"), {
-      text: "https://linkedin.com/in/charles-meylan",
-      width: 96,
-      height: 96,
-      colorDark: "#1a2332",
-      colorLight: "#ffffff",
-      correctLevel: QRCode.CorrectLevel.M
-    });
+    (function () {
+      var qrBlock = document.getElementById("qr-block");
+      var qrContainer = document.getElementById("qrcode");
+      if (typeof QRCode === "function" && qrContainer) {
+        new QRCode(qrContainer, {
+          text: "https://linkedin.com/in/charles-meylan",
+          width: 96,
+          height: 96,
+          colorDark: "#1a2332",
+          colorLight: "#ffffff",
+          correctLevel: QRCode.CorrectLevel.M
+        });
+      } else if (qrBlock) {
+        qrBlock.style.display = "none";
+      }
+    })();
   </script>
 </body>
 </html>
